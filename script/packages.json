@@ -43,6 +43,10 @@
     "version": "5.0.0",
     "url": "https://pypi.org/project/justext"
   },
+  "kgcss": {
+    "version": "1.5.0",
+    "url": "https://pypi.org/project/kgcss"
+  },
   "komikku": {
     "version": "51.6.0",
     "url": "https://codeberg.org/valos/Komikku/releases"
@@ -58,6 +62,10 @@
   "obsidian": {
     "version": "1.15.1",
     "url": "https://github.com/obsidianmd/obsidian-releases/releases"
+  },
+  "onnxruntime": {
+    "version": "1.29.0",
+    "url": "https://github.com/microsoft/onnxruntime/releases"
   },
   "picard": {
     "version": "3.0.2",
