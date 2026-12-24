@@ -20,9 +20,9 @@ KEYWORDS="~amd64"
 DEPEND="
 	dev-libs/glib:2
 	dev-libs/gobject-introspection
-	x11-libs/gdk-pixbuf:2
+	>=x11-libs/gdk-pixbuf-2.44.3:2
 	>=gui-libs/gtk-4.18:4
-	>=gui-libs/gtksourceview-5:5
+	>=gui-libs/gtksourceview-5.20:5
 	>=gui-libs/libadwaita-1.8:1[introspection]
 	>=net-libs/webkit-gtk-2.46:6[introspection]
 "
